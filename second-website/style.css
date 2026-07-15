@@ -1,25 +1,76 @@
-html {
-  background-color: gray;
-  font-family: "Inter", sans-serif;
-  font-size: 10px; 
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: "Geist Pixel", Inter;
+  background: rgb(255, 255, 255) url('images/transparent-texture.png');
 }
 
-button {
-  background-color: darkseagreen;
+body {
+  padding: 2rem;
+}
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 18px 24px;
+  border-radius: 12px;
+  border: 1px solid black;
 }
 
-p, button {
-  font-size: 18px;
+.card {
+  display: grid;
+  gap: 12px;
+  justify-items: start;
 }
 
-button {
-  padding: 10px;
-  box-shadow: 4px 4px black;
+.btn {
+  display: inline-block;
+  padding: 12px 20px;
+  border-radius: 8px;
   border: none;
-  font-weight: 550;
+  font-weight: 700;
+  transition: .2 ease-in;
+  justify-items: stretch;
 }
 
-button:hover {
-  cursor: pointer;
-  opacity: 70%;
+.btn-primary {
+  font-size: .9rem;
+  background-color: grey;
+  color: white;
+  letter-spacing: 1.2px;
 }
+
+.btn:hover {
+  opacity: 80%;
+  cursor: pointer;
+}
+
+.footer {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 12px 0;
+  display: grid;
+  gap: 6px;
+  justify-items: center;
+}
+
+.logos img {
+  width: 20px;
+  height: auto;
+}
+
+.logos {
+  display: flex;
+  gap: 10px;
+}
+
+.platform {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.platform a img {
+  vertical-align: middle;
+}
+
